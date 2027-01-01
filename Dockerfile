@@ -1,5 +1,5 @@
 # hadolint ignore=DL3007
-FROM thinca/vim:latest@sha256:1dede418b9ef6b5b19e61f2781902075bf8f156ba71354039a747946b794e8b5
+FROM thinca/vim:latest@sha256:4aa863fa679e85392884184abeeb1c403a366f34d6db1a5543a265df0104ca29
 
 # reviewdog
 ENV REVIEWDOG_VERSION=v0.21.3
